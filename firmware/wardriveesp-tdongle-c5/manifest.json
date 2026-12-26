@@ -3,9 +3,9 @@
   "author": "Aediliss",
   "chip": "ESP32-C5",
   "boards": ["LilyGO T-Dongle C5"],
-  "version": "1.7.12-tdongle.1",
-  "description": "WardriveESP 1.7.12 with the T-Dongle C5's screen, LED and button: a dashboard on the 0.96\" display, the LED lighting up for Wardrive Go alerts, and BOOT for pages and stealth.",
-  "notes": "If the flasher can't connect, hold BOOT while plugging it in. Rev 1.0: full-chip erase can drop USB; use esptool with --before no-reset and without --erase-all instead of the web flasher. Wardrive Go firmware updates install stock WardriveESP, leaving the screen and LED unused.",
+  "version": "1.7.16-tdongle.1",
+  "description": "WardriveESP 1.7.16 with the T-Dongle C5's screen, LED and button: a dashboard on the 0.96\" display, the LED lighting up for Wardrive Go alerts, and BOOT for pages and stealth.",
+  "notes": "Won't connect? Hold BOOT while plugging in. Rev 1.0: a full-chip erase can drop USB, so use esptool with --before no-reset and without --erase-all. This build refuses firmware updates over Bluetooth (which would install stock WardriveESP and blank the screen); update it over USB instead.",
   "source": "https://github.com/Aediliss/wardriveesp-tdongle-c5",
   "license": "MIT"
 }
